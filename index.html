@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>【公式】SUGOMoRI Log Koti × カッセル | 最高の「森」と「食」を遊び尽くす！</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;700;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --color-main: #4d7c0f;    /* Energetic Green */
+            --color-accent: #f97316;  /* Pop Orange */
+            --color-bg: #fffcf2;      /* Creamy White */
+            --color-text: #2d2d2d;
+        }
+
+        body {
+            font-family: 'Zen Maru Gothic', sans-serif;
+            background-color: var(--color-bg);
+            color: var(--color-text);
+            line-height: 1.7;
+            scroll-behavior: smooth;
+        }
+
+        .pop-title {
+            font-weight: 900;
+            line-height: 1.3;
+        }
+
+        .highlight {
+            background: linear-gradient(transparent 70%, #fde68a 70%);
+        }
+
+        .btn-bounce {
+            background-color: var(--color-accent);
+            color: white;
+            padding: 1.25rem 2.5rem;
+            border-radius: 9999px;
+            display: inline-block;
+            font-weight: 900;
+            font-size: 1.1rem;
+            transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 10px 20px -5px rgba(249, 115, 22, 0.4);
+        }
+
+        .btn-bounce:hover {
+            transform: scale(1.05) rotate(-1deg);
+        }
+
+        .card-pop {
+            background: white;
+            border-radius: 2rem;
+            border: 3px solid #f3f4f6;
+            transition: all 0.3s ease;
+        }
+
+        .card-pop:hover {
+            border-color: var(--color-main);
+            transform: translateY(-5px);
+        }
+
+        .badge {
+            background: var(--color-main);
+            color: white;
+            padding: 0.25rem 1rem;
+            border-radius: 2rem;
+            font-size: 0.8rem;
+            font-weight: 700;
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .bg-pattern {
+            background-image: radial-gradient(#d1d5db 0.5px, transparent 0.5px);
+            background-size: 20px 20px;
+        }
+
+        .benefit-icon {
+            width: 48px;
+            height: 48px;
+            margin: 0 auto 1.5rem;
+            color: #fde68a;
+        }
+    </style>
+</head>
+<body class="bg-pattern">
+
+    <!-- Hero Section (レスポンシブ4分割版) -->
+    <header class="relative min-h-[90vh] md:h-[90vh] flex items-center justify-center p-6 overflow-hidden">
+        
+        <!-- 4分割背景コンテナ -->
+        <div class="absolute inset-4 z-0 rounded-[3rem] overflow-hidden shadow-2xl flex flex-col md:flex-row">
+            
+            <!-- パネル 1: 外観 -->
+            <div class="group flex-1 bg-cover bg-center transition-all duration-700 hover:flex-[1.5] border-b md:border-b-0 md:border-r border-white/20 relative cursor-pointer" 
+                 style="background-image: url('P1060502.jpg');">
+                <div class="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition-colors duration-500"></div>
+                <div class="absolute inset-0 flex items-center justify-center opacity-100 md:opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    <span class="text-white font-bold tracking-[0.3em] text-lg md:text-xl drop-shadow-md border-b-2 border-white pb-1">EXTERIOR</span>
+                </div>
+            </div>
+
+            <!-- パネル 2: 内装 -->
+            <div class="group flex-1 bg-cover bg-center transition-all duration-700 hover:flex-[1.5] border-b md:border-b-0 md:border-r border-white/20 relative cursor-pointer" 
+                 style="background-image: url('P1060563.jpg');">
+                <div class="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition-colors duration-500"></div>
+                <div class="absolute inset-0 flex items-center justify-center opacity-100 md:opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    <span class="text-white font-bold tracking-[0.3em] text-lg md:text-xl drop-shadow-md border-b-2 border-white pb-1">STAY</span>
+                </div>
+            </div>
+
+            <!-- パネル 3: カッセル夜景 -->
+            <div class="group flex-1 bg-cover bg-center transition-all duration-700 hover:flex-[1.5] border-b md:border-b-0 md:border-r border-white/20 relative cursor-pointer" 
+                 style="background-image: url('2.jpg');">
+                <div class="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition-colors duration-500"></div>
+                <div class="absolute inset-0 flex items-center justify-center opacity-100 md:opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    <span class="text-white font-bold tracking-[0.3em] text-lg md:text-xl drop-shadow-md border-b-2 border-white pb-1">DINNER</span>
+                </div>
+            </div>
+
+            <!-- パネル 4: 建物ギャラリー -->
+            <div class="group flex-1 bg-cover bg-center transition-all duration-700 hover:flex-[1.5] relative cursor-pointer" 
+                 style="background-image: url('navitop.jpg');">
+                <div class="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition-colors duration-500"></div>
+                <div class="absolute inset-0 flex items-center justify-center opacity-100 md:opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    <span class="text-white font-bold tracking-[0.3em] text-lg md:text-xl drop-shadow-md border-b-2 border-white pb-1">CONCEPT</span>
+                </div>
+            </div>
+            
+            <!-- 全体の文字可読性用オーバーレイ -->
+            <div class="absolute inset-0 bg-black/30 pointer-events-none md:bg-black/20"></div>
+        </div>
+
+        <!-- ヒーローテキスト -->
+        <div class="relative z-10 text-center text-white max-w-4xl px-4 pointer-events-none">
+            <div class="inline-block bg-white/20 backdrop-blur-md px-4 py-1 rounded-full mb-6 border border-white/30">
+                <p class="text-sm font-bold tracking-widest uppercase">Special Collaboration Stay</p>
+            </div>
+            <h1 class="pop-title text-4xl md:text-7xl mb-8 leading-tight drop-shadow-lg">
+                泊まるのは、森。<br>
+                食べるのは、名店。
+            </h1>
+            <p class="text-lg md:text-2xl mb-12 font-medium leading-relaxed drop-shadow-md">
+                最高のログハウスと、憧れのディナー。<br class="hidden md:block">
+                生野高原の“いいとこ取り”を詰め込んだ、<br class="hidden md:block">
+                遊び心あふれる大人プランできました！
+            </p>
+            <a href="#booking" class="btn-bounce pointer-events-auto">予約する！</a>
+        </div>
+    </header>
+
+    <section class="py-24 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="pop-title text-3xl md:text-4xl mb-8">
+                <span class="text-orange-500">「泊まる」</span>と<span class="text-green-600">「食べる」</span>を、<br>
+                それぞれ一番いい場所で。
+            </h2>
+            <div class="bg-white p-8 md:p-12 rounded-[2.5rem] shadow-xl relative">
+                <div class="absolute -top-6 -left-6 bg-orange-500 text-white w-20 h-20 rounded-full flex items-center justify-center font-black rotate-[-15deg] shadow-lg">POINT</div>
+                <p class="text-lg leading-relaxed text-gray-700">
+                    宿泊は自然の中の貸別荘。<br>
+                    食事はプロが腕を振るうレストラン。<br>
+                    <span class="highlight font-bold">「どっちも妥協したくない！」</span><br>
+                    そんな大人のわがままを叶える、新しい滞在スタイルです。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2">
+                <div class="relative">
+                    <img src="P1060563.jpg" alt="Log House Stay" class="w-full rounded-[2.5rem] shadow-2xl rotate-[-2deg] object-cover aspect-[4/3]" onerror="this.src='https://images.unsplash.com/photo-1542718610-a1d656d1884c?q=80&w=2070&auto=format&fit=crop';">
+                    <div class="absolute -bottom-6 -right-6 bg-green-700 text-white p-6 rounded-3xl shadow-xl hidden md:block">
+                        <p class="text-xl font-black">Private<br>Space!</p>
+                    </div>
+                </div>
+            </div>
+            <div class="md:w-1/2 space-y-6">
+                <span class="badge">LOG KOTI EXPERIENCE</span>
+                <h3 class="pop-title text-3xl md:text-4xl text-green-800 leading-tight">森に包まれる、<br>秘密基地ステイ</h3>
+                <p class="text-gray-600 leading-loose">
+                    木の香りに包まれる本格ログハウス、Log Koti。<br>
+                    夜はウッドデッキで焚き火を囲んで語り合うもよし、<br>
+                    誰にも邪魔されないプライベート空間で思い切り羽を伸ばすもよし。<br>
+                    大人が童心に帰れる、自由な時間が待っています。
+                </p>
+                <div class="flex gap-4 pt-4 border-t border-gray-100">
+                    <span class="text-orange-500 font-bold">#ログハウス</span>
+                    <span class="text-orange-500 font-bold">#星空観賞</span>
+                    <span class="text-orange-500 font-bold">#静寂</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 bg-orange-50 rounded-[3rem] mx-4 my-8">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row-reverse items-center gap-12">
+            <div class="md:w-1/2">
+                <div class="relative">
+                    <img src="images/log01.jpg" alt="Dome Sauna" class="w-full rounded-[2.5rem] shadow-2xl rotate-[2deg] object-cover aspect-[4/3]" onerror="this.src='https://images.unsplash.com/photo-1515377905703-c4788e51af15?q=80&w=2070&auto=format&fit=crop';">
+                    <div class="absolute -top-6 -left-6 bg-orange-500 text-white p-6 rounded-3xl shadow-xl hidden md:block">
+                        <p class="text-xl font-black">Relax<br>Time!</p>
+                    </div>
+                </div>
+            </div>
+            <div class="md:w-1/2 space-y-6">
+                <span class="badge" style="background-color: var(--color-accent);">DOME SAUNA</span>
+                <h3 class="pop-title text-3xl md:text-4xl text-orange-600 leading-tight">宿泊者だけの特等席、<br>森のドームサウナ</h3>
+                <p class="text-gray-600 leading-loose">
+                    Log Kotiの敷地内にある、完全貸切のドームサウナ。<br>
+                    セルフロウリュで好みの温度に。自分たちだけの空間だから、周りを気にせず心ゆくまで「ととのう」体験を。<br>
+                    サウナから一歩外に出れば、高原の澄んだ空気が全身を包み込みます。
+                </p>
+                <div class="flex gap-4 pt-4 border-t border-gray-100">
+                    <span class="text-green-700 font-bold">#ドームサウナ</span>
+                    <span class="text-green-700 font-bold">#セルフロウリュ</span>
+                    <span class="text-green-700 font-bold">#完全貸切</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 bg-green-50 rounded-[3rem] mx-4">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2">
+                <div class="relative">
+                    <img src="2.jpg" alt="Kassel Experience" class="w-full rounded-[2.5rem] shadow-2xl rotate-[-2deg] object-cover aspect-[4/3]" onerror="this.src='https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=1974&auto=format&fit=crop';">
+                    <div class="absolute -bottom-6 -right-6 bg-orange-500 text-white p-6 rounded-3xl shadow-xl hidden md:block">
+                        <p class="text-xl font-black">Special<br>Menu!</p>
+                    </div>
+                </div>
+            </div>
+            <div class="md:w-1/2 space-y-6">
+                <span class="badge">KASSEL DINNER</span>
+                <h3 class="pop-title text-3xl md:text-4xl text-orange-600 leading-tight">夜は、最高のご馳走を<br>堪能する。</h3>
+                <p class="text-gray-600 leading-loose">
+                    夕食は、森の中の名店「カッセル」で本格コースを。<br>
+                    但馬牛をはじめ、生野高原の旬を閉じ込めた料理は、まさに芸術。
+                </p>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-white/60 p-3 rounded-2xl border border-orange-100">
+                        <p class="text-xs font-bold text-orange-600">MAIN DISH</p>
+                        <p class="text-sm font-bold">極上但馬牛ステーキ</p>
+                    </div>
+                    <div class="bg-white/60 p-3 rounded-2xl border border-orange-100">
+                        <p class="text-xs font-bold text-orange-600">LOCAL FOOD</p>
+                        <p class="text-sm font-bold">生野高原の旬野菜</p>
+                    </div>
+                </div>
+                <div class="bg-white p-5 rounded-[2rem] shadow-sm border-2 border-dashed border-orange-200">
+                    <p class="text-sm font-bold text-gray-700 leading-relaxed italic">
+                        「送迎付きだから、お二人ともワインが楽しめます🍷」
+                    </p>
+                    <p class="text-xs text-gray-500 mt-2">
+                        ※宿泊先からカッセルまで、専用車でらくらく往復送迎！
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6">
+        <div class="max-w-5xl mx-auto text-center px-4">
+            <span class="badge mb-6">FRESH MORNING</span>
+            <h3 class="pop-title text-3xl md:text-5xl mb-12 leading-snug">朝は、森のピクニック気分で。</h3>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="card-pop p-8 text-left space-y-6">
+                    <p class="text-gray-600 leading-loose">
+                        朝食は、前日のディナー後にカッセルから受け取る「特製バスケット」。<br><br>
+                        好きな時間に起きて、好きな場所で。<br>
+                        小鳥の声をBGMに、ウッドデッキで楽しむ朝ごはんは格別です。<br>
+                        <span class="font-bold text-green-700 underline underline-offset-8">「チェックアウトに追われない朝」</span>という最高の贅沢。
+                    </p>
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?q=80&w=2070&auto=format&fit=crop" alt="Breakfast Basket" class="w-full h-56 object-cover rounded-2xl shadow-lg">
+                        <p class="text-[10px] text-gray-400 mt-2 text-right">※画像はイメージです</p>
+                    </div>
+                </div>
+                <div class="space-y-6">
+                    <div class="bg-orange-100 p-8 rounded-3xl text-left shadow-sm">
+                        <h4 class="font-black text-orange-600 text-lg mb-2">♪ Time Free</h4>
+                        <p class="text-sm">お腹が空いた時が、あなたの朝食時間。</p>
+                    </div>
+                    <div class="bg-green-100 p-8 rounded-3xl text-left shadow-sm">
+                        <h4 class="font-black text-green-700 text-lg mb-2">♪ Location Free</h4>
+                        <p class="text-sm">デッキでもリビングでも、好きな場所が特等席。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-green-800 text-white rounded-t-[4rem]">
+        <div class="max-w-6xl mx-auto px-6">
+            <h3 class="pop-title text-3xl text-center mb-16 italic opacity-80">"Good things only"</h3>
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="text-center p-8 bg-white/10 rounded-[2rem] border border-white/20">
+                    <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2L19 12H5L12 2Z" />
+                        <path d="M12 7L21 17H3L12 7Z" />
+                        <path d="M12 22V17" />
+                    </svg>
+                    <h4 class="font-black text-xl mb-4">自然も料理も妥協なし</h4>
+                    <p class="text-sm leading-loose opacity-70">アウトドアの解放感と、レストランの高級感を一度に味わえます。</p>
+                </div>
+                <div class="text-center p-8 bg-white/10 rounded-[2rem] border border-white/20">
+                    <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="1" y="10" width="22" height="8" rx="2" />
+                        <path d="M7 10L9 4H15L17 10" />
+                        <circle cx="7" cy="18" r="2" />
+                        <circle cx="17" cy="18" r="2" />
+                    </svg>
+                    <h4 class="font-black text-xl mb-4">手間なし・満足度MAX</h4>
+                    <p class="text-sm leading-loose opacity-70">送迎付き、朝食付き。面倒なことは全部お任せでOK！</p>
+                </div>
+                <div class="text-center p-8 bg-white/10 rounded-[2rem] border border-white/20">
+                    <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M8 22h8" />
+                        <path d="M12 11V22" />
+                        <path d="M7 3C7 3 5 8 12 8C19 8 17 3 17 3H7Z" />
+                        <path d="M12 8c0 3.314-2.239 6-5 6v1c0 2.761 2.239 5 5 5s5-2.239 5-5v-1c-2.761 0-5-2.686-5-6Z" />
+                    </svg>
+                    <h4 class="font-black text-xl mb-4">大人のための贅沢</h4>
+                    <p class="text-sm leading-loose opacity-70">静かな空間で、大切な人と「食」と「空間」を楽しむご褒美タイム。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="py-24 px-6 bg-white relative">
+        <div class="max-w-3xl mx-auto px-4">
+            <div class="relative">
+                <div class="absolute -top-12 -right-6 w-32 h-32 bg-yellow-400 rounded-full flex items-center justify-center font-black rotate-12 shadow-lg z-10 text-center text-sm leading-tight text-yellow-900">
+                    記念日にも<br>おすすめ！
+                </div>
+                <div class="border-[4px] border-green-700 rounded-[3rem] p-8 md:p-16 relative bg-white shadow-2xl">
+                    <h2 class="pop-title text-3xl text-center mb-12 tracking-wider">Plan Details</h2>
+                    <ul class="space-y-8">
+                        <li class="flex items-start gap-4 pb-6 border-b border-gray-100">
+                            <span class="text-orange-500 text-xl font-bold">01</span>
+                            <div>
+                                <p class="font-bold">一泊二食付き特別プラン</p>
+                                <p class="text-sm text-gray-500">Log Kotiでの宿泊 ＋ カッセルでの食事</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4 pb-6 border-b border-gray-100">
+                            <span class="text-orange-500 text-xl font-bold">02</span>
+                            <div>
+                                <p class="font-bold">夕食：カッセル特別ディナー</p>
+                                <p class="text-sm text-gray-500">ご希望に合わせて送迎車がお迎えにあがります</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4 pb-6 border-b border-gray-100">
+                            <span class="text-orange-500 text-xl font-bold">03</span>
+                            <div>
+                                <p class="font-bold">朝食：特製バスケットをお部屋で</p>
+                                <p class="text-sm text-gray-500">レストランの味を、翌朝お好きな時間に。</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4 pb-6 border-b border-gray-100">
+                            <span class="text-orange-500 text-xl font-bold">04</span>
+                            <div>
+                                <p class="font-bold">アクティビティ：ドームサウナ</p>
+                                <p class="text-sm text-gray-500">宿泊者限定・完全貸切（ロウリュ対応）</p>
+                            </div>
+                        </li>
+                    </ul>
+                    <div class="mt-12 text-center">
+                        <a href="#" onclick="alert('予約システムへ遷移します')" class="btn-bounce w-full md:w-auto px-12">予約する！</a>
+                        <p class="mt-6 text-[10px] text-gray-400 tracking-widest uppercase">※キャンセルポリシーは予約サイトにてご確認ください</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-16 bg-[#2d2d2d] text-white text-center">
+        <div class="container mx-auto px-6">
+            <h2 class="pop-title text-2xl mb-12 text-gray-200">生野高原で、忘れられない週末を。</h2>
+            <div class="flex flex-wrap justify-center gap-12 mb-16 text-gray-100">
+                <div class="text-left">
+                    <p class="text-xs text-gray-400 mb-2 uppercase tracking-widest">Stay Location</p>
+                    <a href="https://sugomori.hyogo.jp/plan/log-koti/" target="_blank" rel="noopener noreferrer" class="font-bold hover:text-orange-400 hover:underline transition-all">SUGOMoRIリゾート生野高原 Log Koti</a>
+                </div>
+                <div class="text-left">
+                    <p class="text-xs text-gray-400 mb-2 uppercase tracking-widest">Restaurant</p>
+                    <a href="https://kassel.jp/" target="_blank" rel="noopener noreferrer" class="font-bold hover:text-orange-400 hover:underline transition-all">カッセル (Kassel)</a>
+                </div>
+            </div>
+            <p class="text-[10px] opacity-40 tracking-[0.2em]">&copy; 2024 SUGOMoRI x Kassel Collaboration. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // スクロール時のフェードインアニメーション
+        const observerOptions = { threshold: 0.15 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section, div[class*="md:w-"], .card-pop').forEach(el => {
+            el.classList.add('fade-in');
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
